@@ -1,0 +1,6 @@
+{
+  "name": "Empowering Student Leaders: From Ideas to Impact",
+  "description": "An interactive Apple Keynote-style 16:9 presentation for school captains by Ishwar Pujara (Grade 12 – Computer Engineering).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
